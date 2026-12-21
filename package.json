@@ -20,7 +20,7 @@
     "release": "standard-version"
   },
   "dependencies": {
-    "has-ansi": "^6.0.0",
+    "has-ansi": "^6.0.2",
     "strip-ansi": "^7.1.0"
   },
   "devDependencies": {
