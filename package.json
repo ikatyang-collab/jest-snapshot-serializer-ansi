@@ -20,8 +20,8 @@
     "release": "release-it"
   },
   "dependencies": {
-    "has-ansi": "6.0.2",
-    "strip-ansi": "8.0.0"
+    "has-ansi": "^6.0.2",
+    "strip-ansi": "^8.0.0"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "5.1.2",

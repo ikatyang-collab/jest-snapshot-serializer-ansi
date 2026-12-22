@@ -3,7 +3,7 @@
   dependencyDashboardApproval: true,
   rangeStrategy: 'bump',
   postUpdateOptions: ['yarnDedupeHighest'],
-  extends: [':pinDependencies', ':pinDevDependencies'],
+  extends: [':pinDevDependencies'],
   lockFileMaintenance: { enabled: true },
   packageRules: [
     {
