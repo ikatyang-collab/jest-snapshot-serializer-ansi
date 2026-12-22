@@ -41,9 +41,9 @@ jobs:
           - '24'
           - '22'
           - '20'
-          - '18'
-          - '16'
-          - '14'
+          # - '18'
+          # - '16'
+          # - '14'
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
