@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "has-ansi": "^6.0.2",
-    "strip-ansi": "^7.1.0"
+    "strip-ansi": "^8.0.0"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "5.0.0",

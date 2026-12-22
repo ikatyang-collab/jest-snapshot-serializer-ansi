@@ -750,7 +750,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ansi-regex@npm:^6.0.1, ansi-regex@npm:^6.2.2":
+"ansi-regex@npm:^6.0.1, ansi-regex@npm:^6.2.2, ansi-regex@npm:^6.6.0":
   version: 6.6.0
   resolution: "ansi-regex@npm:6.6.0"
   checksum: 10/101ea2a09dd4ab8a2329764a727280c76f38211c95156abd902a15de0a06939d02ca03075c873ff823459ff083a46e4a3c5aba66c7a4394eddfdddfc933e6fdc
@@ -1342,7 +1342,7 @@ __metadata:
     has-ansi: "npm:^6.0.2"
     prettier: "npm:3.8.4"
     release-it: "npm:21.3.0"
-    strip-ansi: "npm:^7.1.0"
+    strip-ansi: "npm:^8.0.0"
     typescript: "npm:6.0.3"
     vite: "npm:8.3.7"
     vitest: "npm:5.0.0"
@@ -2140,12 +2140,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"strip-ansi@npm:^7.1.0, strip-ansi@npm:^7.1.2":
+"strip-ansi@npm:^7.1.2":
   version: 7.2.0
   resolution: "strip-ansi@npm:7.2.0"
   dependencies:
     ansi-regex: "npm:^6.2.2"
   checksum: 10/96da3bc6d73cfba1218625a3d66cf7d37a69bf0920d8735b28f9eeaafcdb6c1fe8440e1ae9eb1ba0ca355dbe8702da872e105e2e939fa93e7851b3cb5dd7d316
+  languageName: node
+  linkType: hard
+
+"strip-ansi@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "strip-ansi@npm:8.0.0"
+  dependencies:
+    ansi-regex: "npm:^6.6.0"
+  checksum: 10/4c44dce971232c29e2598967d1c7fb88cdf99c5c7a32e8a945c7b3c9be532292406342c4fac4164d9b97bfcc6f21d191aac42adee13a285885cfc66b6573d7d2
   languageName: node
   linkType: hard
 
