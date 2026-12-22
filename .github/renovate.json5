@@ -2,6 +2,9 @@
   $schema: 'https://docs.renovatebot.com/renovate-schema.json',
   dependencyDashboardApproval: true,
   rangeStrategy: 'bump',
+  postUpdateOptions: ['yarnDedupeHighest'],
+  extends: [':pinDependencies', ':pinDevDependencies'],
+  lockFileMaintenance: { enabled: true },
   packageRules: [
     {
       groupName: 'non-major dev-dependencies',

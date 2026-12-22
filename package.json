@@ -13,7 +13,6 @@
   },
   "license": "MIT",
   "scripts": {
-    "prepack": "pnpm run build",
     "lint": "prettier --check .",
     "test": "vitest",
     "build": "tsc -p ./tsconfig.build.json",
@@ -38,10 +37,6 @@
     "/lib/**/*",
     "/CHANGELOG.md"
   ],
-  "packageManager": "pnpm@11.7.0",
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild"
-    ]
-  }
+  "sideEffects": false,
+  "packageManager": "yarn@4.19.0"
 }
