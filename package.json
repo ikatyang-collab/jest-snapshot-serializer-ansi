@@ -16,7 +16,7 @@
     "lint": "prettier --check .",
     "test": "vitest",
     "build": "tsc -p ./tsconfig.build.json",
-    "release": "standard-version"
+    "release": "release-it"
   },
   "dependencies": {
     "has-ansi": "^6.0.2",
@@ -25,7 +25,7 @@
   "devDependencies": {
     "@vitest/coverage-v8": "5.0.0",
     "prettier": "3.8.4",
-    "standard-version": "9.5.0",
+    "release-it": "21.3.0",
     "typescript": "6.0.3",
     "vite": "8.3.7",
     "vitest": "5.0.0"
@@ -34,8 +34,7 @@
     "node": ">=16"
   },
   "files": [
-    "/lib/**/*",
-    "/CHANGELOG.md"
+    "/lib/**/*"
   ],
   "sideEffects": false,
   "packageManager": "yarn@4.19.0"
