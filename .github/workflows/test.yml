@@ -14,16 +14,20 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
-      - run: pnpm run lint
-  build:
+      - run: yarn lint
+
+  preview:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
-      - run: pnpm run build
+      - run: yarn build
+      - if: ${{ !github.event.repository.fork }}
+        run: npx pkg-pr-new publish --compact
+
   test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
-      - run: pnpm run test
+      - run: yarn test
