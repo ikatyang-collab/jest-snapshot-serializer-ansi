@@ -1,5 +1,9 @@
 name: setup
 description: setup
+inputs:
+  node-version:
+    description: 'Node.js version'
+    default: ''
 runs:
   using: composite
   steps:
@@ -7,5 +11,7 @@ runs:
       with:
         cache: yarn
         registry-url: 'https://registry.npmjs.org'
+        node-version: ${{ inputs.node-version }}
+        allow-alpha: true
     - run: yarn install
       shell: bash
